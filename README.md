@@ -1,6 +1,6 @@
 # Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Deniz Sarp
 
-## Software Engineer | Backend & Systems Programming
+## Computer Engineer | Backend & Systems Programming
 
 I'm a Computer Engineering student and currently work at a software company as an ERP Technical Specialist and Software Developer.
 
