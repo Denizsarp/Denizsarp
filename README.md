@@ -4,7 +4,7 @@
 
 I'm a Computer Engineering student and currently work at a software company as an ERP Technical Specialist and Software Developer.
 
-I mainly develop FastAPI services, webhooks, and API integrations for ERP systems. I also develop and train deep learning models.
+I mainly develop low-level programs, Linux API services,  FastAPI services, webhooks, and API integrations for ERP systems. I also develop and train deep learning models.
 
 I'm particularly interested in operating systems and low-level programming, and I'm currently working on building my own operating system from scratch.
 
